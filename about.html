@@ -68,13 +68,13 @@
 
         /* ===== VIDEO HERO ===== */
         .video-hero {
-            min-height: 90vh;
+            min-height: 60vh;
             background: #0A0A0A;
             color: #fff;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 100px 60px 80px;
+            padding: 80px 60px 64px;
             position: relative;
         }
         .video-hero-inner {
@@ -98,50 +98,6 @@
             line-height: 1.08;
             margin-bottom: 20px;
             letter-spacing: -0.02em;
-        }
-        .video-hero-subtitle {
-            font-family: 'Inter', sans-serif;
-            font-size: 1rem;
-            font-weight: 400;
-            line-height: 1.65;
-            color: rgba(255,255,255,0.45);
-            margin-bottom: 56px;
-            letter-spacing: 0.01em;
-        }
-        .video-placeholder {
-            width: 100%;
-            max-width: 720px;
-            margin: 0 auto;
-            aspect-ratio: 16 / 9;
-            background: #1A1A1A;
-            border: 1px solid rgba(255,255,255,0.1);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            gap: 16px;
-            cursor: default;
-        }
-        .video-placeholder-icon {
-            width: 64px;
-            height: 64px;
-            border-radius: 50%;
-            border: 2px solid rgba(255,255,255,0.15);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .video-placeholder-icon svg {
-            width: 20px;
-            height: 20px;
-            fill: rgba(255,255,255,0.3);
-        }
-        .video-placeholder-text {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            color: rgba(255,255,255,0.25);
-            letter-spacing: 0.04em;
         }
 
         /* ===== CHAPTERS SECTION ===== */
@@ -506,14 +462,6 @@
         <div class="video-hero-inner">
             <div class="video-hero-label">About</div>
             <h1 class="video-hero-title">Where I've been.<br>Where I'm going.</h1>
-            <p class="video-hero-subtitle">A 90-second take on what drives me and the kind of work I'm looking for next.</p>
-            <div class="video-placeholder">
-                <video preload="metadata" poster="" playsinline muted style="display:none"></video>
-                <div class="video-placeholder-icon">
-                    <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg>
-                </div>
-                <div class="video-placeholder-text">Video coming soon</div>
-            </div>
         </div>
     </section>
 
